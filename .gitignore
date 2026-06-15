@@ -1,0 +1,5 @@
+# dependencies
+node_modules/
+
+*.pyc
+__pycache__/

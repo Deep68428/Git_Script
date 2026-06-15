@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Responsive Flask App</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="{{ url_for('static', filename='app.css') }}">
+</head>
+<body>
+  <div class="app-container">
+    <header>
+      <h1>Responsive Dashboard</h1>
+      <p class="subtitle">Works on PC, Tablet, and Mobile</p>
+    </header>
+
+    <section class="upload-section">
+      <h2>Upload Files</h2>
+      <div class="button-container">
+        <button class="filter-button">Filter</button>
+        <label class="file-label">Choose File</label>
+        <button class="upload-button">Upload</button>
+      </div>
+    </section>
+
+    <div class="task-stats">
+      <div class="stat">Pending: 12</div>
+      <div class="stat">Completed: 34</div>
+      <div class="stat">Failed: 3</div>
+    </div>
+
+    <section class="table-section">
+      <h2>Task Table</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Task</th>
+            <th>Status</th>
+            <th>Date</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Upload invoice</td>
+            <td>Pending</td>
+            <td>2025-06-26</td>
+          </tr>
+          <tr>
+            <td>Analyze report</td>
+            <td>Completed</td>
+            <td>2025-06-25</td>
+          </tr>
+          <tr>
+            <td>Generate PDF</td>
+            <td>Failed</td>
+            <td>2025-06-24</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+  </div>
+</body>
+</html>
